@@ -1,0 +1,711 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		AA25548429022CCD007FB6EE /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA25548329022CCD007FB6EE /* AppDelegate.swift */; };
+		AA25548629022CCD007FB6EE /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA25548529022CCD007FB6EE /* SceneDelegate.swift */; };
+		AA25548829022CCD007FB6EE /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA25548729022CCD007FB6EE /* ViewController.swift */; };
+		AA25548B29022CCD007FB6EE /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = AA25548929022CCD007FB6EE /* Main.storyboard */; };
+		AA25548D29022CCE007FB6EE /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AA25548C29022CCE007FB6EE /* Assets.xcassets */; };
+		AA25549029022CCE007FB6EE /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = AA25548E29022CCE007FB6EE /* LaunchScreen.storyboard */; };
+		AA25549B29022CCF007FB6EE /* Click_the_ButtonTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA25549A29022CCF007FB6EE /* Click_the_ButtonTests.swift */; };
+		AA2554A529022CCF007FB6EE /* Click_the_ButtonUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA2554A429022CCF007FB6EE /* Click_the_ButtonUITests.swift */; };
+		AA2554A729022CCF007FB6EE /* Click_the_ButtonUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA2554A629022CCF007FB6EE /* Click_the_ButtonUITestsLaunchTests.swift */; };
+		AA38AED533185FAA04E45CF4 /* libPods-Click the Button.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 4D54B154AB9D4B06E366B6E6 /* libPods-Click the Button.a */; };
+		AA66BDDC290ED71400125F85 /* FirebaseDatabase in Frameworks */ = {isa = PBXBuildFile; productRef = AA66BDDB290ED71400125F85 /* FirebaseDatabase */; };
+		AA66BDDE290ED71400125F85 /* FirebaseDatabaseSwift in Frameworks */ = {isa = PBXBuildFile; productRef = AA66BDDD290ED71400125F85 /* FirebaseDatabaseSwift */; };
+		AA66BDE1290EDB5A00125F85 /* GoogleMobileAds in Frameworks */ = {isa = PBXBuildFile; productRef = AA66BDE0290EDB5A00125F85 /* GoogleMobileAds */; };
+		AAA4073A290EE0CC006BD8D5 /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = AAA40739290EE0CB006BD8D5 /* GoogleService-Info.plist */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		AA25549729022CCF007FB6EE /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = AA25547829022CCD007FB6EE /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = AA25547F29022CCD007FB6EE;
+			remoteInfo = "Click the Button";
+		};
+		AA2554A129022CCF007FB6EE /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = AA25547829022CCD007FB6EE /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = AA25547F29022CCD007FB6EE;
+			remoteInfo = "Click the Button";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		26542A28D3F0A6FA57F2BFC5 /* Pods-Click the Button.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Click the Button.release.xcconfig"; path = "Target Support Files/Pods-Click the Button/Pods-Click the Button.release.xcconfig"; sourceTree = "<group>"; };
+		4D54B154AB9D4B06E366B6E6 /* libPods-Click the Button.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = "libPods-Click the Button.a"; sourceTree = BUILT_PRODUCTS_DIR; };
+		A2472C81594437576DA78DA1 /* Pods-Click the Button.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Click the Button.debug.xcconfig"; path = "Target Support Files/Pods-Click the Button/Pods-Click the Button.debug.xcconfig"; sourceTree = "<group>"; };
+		AA25548029022CCD007FB6EE /* Click the Button.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Click the Button.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		AA25548329022CCD007FB6EE /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		AA25548529022CCD007FB6EE /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		AA25548729022CCD007FB6EE /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		AA25548A29022CCD007FB6EE /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		AA25548C29022CCE007FB6EE /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		AA25548F29022CCE007FB6EE /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		AA25549629022CCF007FB6EE /* Click the ButtonTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Click the ButtonTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		AA25549A29022CCF007FB6EE /* Click_the_ButtonTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Click_the_ButtonTests.swift; sourceTree = "<group>"; };
+		AA2554A029022CCF007FB6EE /* Click the ButtonUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Click the ButtonUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		AA2554A429022CCF007FB6EE /* Click_the_ButtonUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Click_the_ButtonUITests.swift; sourceTree = "<group>"; };
+		AA2554A629022CCF007FB6EE /* Click_the_ButtonUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Click_the_ButtonUITestsLaunchTests.swift; sourceTree = "<group>"; };
+		AAA40739290EE0CB006BD8D5 /* GoogleService-Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
+		AAA4073F290EE1C7006BD8D5 /* Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		AA25547D29022CCD007FB6EE /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA66BDE1290EDB5A00125F85 /* GoogleMobileAds in Frameworks */,
+				AA66BDDE290ED71400125F85 /* FirebaseDatabaseSwift in Frameworks */,
+				AA66BDDC290ED71400125F85 /* FirebaseDatabase in Frameworks */,
+				AA38AED533185FAA04E45CF4 /* libPods-Click the Button.a in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AA25549329022CCF007FB6EE /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AA25549D29022CCF007FB6EE /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		47AB58E10F5FAA1EE8EC3B92 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				4D54B154AB9D4B06E366B6E6 /* libPods-Click the Button.a */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		AA25547729022CCD007FB6EE = {
+			isa = PBXGroup;
+			children = (
+				AA25548229022CCD007FB6EE /* Click the Button */,
+				AA25549929022CCF007FB6EE /* Click the ButtonTests */,
+				AA2554A329022CCF007FB6EE /* Click the ButtonUITests */,
+				AA25548129022CCD007FB6EE /* Products */,
+				C19785FF9F4E3D7D7FDA3DB2 /* Pods */,
+				47AB58E10F5FAA1EE8EC3B92 /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		AA25548129022CCD007FB6EE /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				AA25548029022CCD007FB6EE /* Click the Button.app */,
+				AA25549629022CCF007FB6EE /* Click the ButtonTests.xctest */,
+				AA2554A029022CCF007FB6EE /* Click the ButtonUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		AA25548229022CCD007FB6EE /* Click the Button */ = {
+			isa = PBXGroup;
+			children = (
+				AA25548329022CCD007FB6EE /* AppDelegate.swift */,
+				AA25548529022CCD007FB6EE /* SceneDelegate.swift */,
+				AA25548729022CCD007FB6EE /* ViewController.swift */,
+				AA25548929022CCD007FB6EE /* Main.storyboard */,
+				AA25548C29022CCE007FB6EE /* Assets.xcassets */,
+				AA25548E29022CCE007FB6EE /* LaunchScreen.storyboard */,
+				AAA40739290EE0CB006BD8D5 /* GoogleService-Info.plist */,
+				AAA4073F290EE1C7006BD8D5 /* Info.plist */,
+			);
+			path = "Click the Button";
+			sourceTree = "<group>";
+		};
+		AA25549929022CCF007FB6EE /* Click the ButtonTests */ = {
+			isa = PBXGroup;
+			children = (
+				AA25549A29022CCF007FB6EE /* Click_the_ButtonTests.swift */,
+			);
+			path = "Click the ButtonTests";
+			sourceTree = "<group>";
+		};
+		AA2554A329022CCF007FB6EE /* Click the ButtonUITests */ = {
+			isa = PBXGroup;
+			children = (
+				AA2554A429022CCF007FB6EE /* Click_the_ButtonUITests.swift */,
+				AA2554A629022CCF007FB6EE /* Click_the_ButtonUITestsLaunchTests.swift */,
+			);
+			path = "Click the ButtonUITests";
+			sourceTree = "<group>";
+		};
+		C19785FF9F4E3D7D7FDA3DB2 /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				A2472C81594437576DA78DA1 /* Pods-Click the Button.debug.xcconfig */,
+				26542A28D3F0A6FA57F2BFC5 /* Pods-Click the Button.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		AA25547F29022CCD007FB6EE /* Click the Button */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AA2554AA29022CCF007FB6EE /* Build configuration list for PBXNativeTarget "Click the Button" */;
+			buildPhases = (
+				A3FC37BE9E0B91DE2C23EE9C /* [CP] Check Pods Manifest.lock */,
+				AA25547C29022CCD007FB6EE /* Sources */,
+				AA25547D29022CCD007FB6EE /* Frameworks */,
+				AA25547E29022CCD007FB6EE /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "Click the Button";
+			packageProductDependencies = (
+				AA66BDDB290ED71400125F85 /* FirebaseDatabase */,
+				AA66BDDD290ED71400125F85 /* FirebaseDatabaseSwift */,
+				AA66BDE0290EDB5A00125F85 /* GoogleMobileAds */,
+			);
+			productName = "Click the Button";
+			productReference = AA25548029022CCD007FB6EE /* Click the Button.app */;
+			productType = "com.apple.product-type.application";
+		};
+		AA25549529022CCF007FB6EE /* Click the ButtonTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AA2554AD29022CCF007FB6EE /* Build configuration list for PBXNativeTarget "Click the ButtonTests" */;
+			buildPhases = (
+				AA25549229022CCF007FB6EE /* Sources */,
+				AA25549329022CCF007FB6EE /* Frameworks */,
+				AA25549429022CCF007FB6EE /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				AA25549829022CCF007FB6EE /* PBXTargetDependency */,
+			);
+			name = "Click the ButtonTests";
+			productName = "Click the ButtonTests";
+			productReference = AA25549629022CCF007FB6EE /* Click the ButtonTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		AA25549F29022CCF007FB6EE /* Click the ButtonUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AA2554B029022CCF007FB6EE /* Build configuration list for PBXNativeTarget "Click the ButtonUITests" */;
+			buildPhases = (
+				AA25549C29022CCF007FB6EE /* Sources */,
+				AA25549D29022CCF007FB6EE /* Frameworks */,
+				AA25549E29022CCF007FB6EE /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				AA2554A229022CCF007FB6EE /* PBXTargetDependency */,
+			);
+			name = "Click the ButtonUITests";
+			productName = "Click the ButtonUITests";
+			productReference = AA2554A029022CCF007FB6EE /* Click the ButtonUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		AA25547829022CCD007FB6EE /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1400;
+				LastUpgradeCheck = 1400;
+				TargetAttributes = {
+					AA25547F29022CCD007FB6EE = {
+						CreatedOnToolsVersion = 14.0.1;
+					};
+					AA25549529022CCF007FB6EE = {
+						CreatedOnToolsVersion = 14.0.1;
+						TestTargetID = AA25547F29022CCD007FB6EE;
+					};
+					AA25549F29022CCF007FB6EE = {
+						CreatedOnToolsVersion = 14.0.1;
+						TestTargetID = AA25547F29022CCD007FB6EE;
+					};
+				};
+			};
+			buildConfigurationList = AA25547B29022CCD007FB6EE /* Build configuration list for PBXProject "Click the Button" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = AA25547729022CCD007FB6EE;
+			packageReferences = (
+				AA66BDDA290ED71300125F85 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+				AA66BDDF290EDB5A00125F85 /* XCRemoteSwiftPackageReference "swift-package-manager-google-mobile-ads" */,
+			);
+			productRefGroup = AA25548129022CCD007FB6EE /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				AA25547F29022CCD007FB6EE /* Click the Button */,
+				AA25549529022CCF007FB6EE /* Click the ButtonTests */,
+				AA25549F29022CCF007FB6EE /* Click the ButtonUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		AA25547E29022CCD007FB6EE /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA25549029022CCE007FB6EE /* LaunchScreen.storyboard in Resources */,
+				AA25548D29022CCE007FB6EE /* Assets.xcassets in Resources */,
+				AAA4073A290EE0CC006BD8D5 /* GoogleService-Info.plist in Resources */,
+				AA25548B29022CCD007FB6EE /* Main.storyboard in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AA25549429022CCF007FB6EE /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AA25549E29022CCF007FB6EE /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		A3FC37BE9E0B91DE2C23EE9C /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-Click the Button-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		AA25547C29022CCD007FB6EE /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA25548829022CCD007FB6EE /* ViewController.swift in Sources */,
+				AA25548429022CCD007FB6EE /* AppDelegate.swift in Sources */,
+				AA25548629022CCD007FB6EE /* SceneDelegate.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AA25549229022CCF007FB6EE /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA25549B29022CCF007FB6EE /* Click_the_ButtonTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AA25549C29022CCF007FB6EE /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA2554A529022CCF007FB6EE /* Click_the_ButtonUITests.swift in Sources */,
+				AA2554A729022CCF007FB6EE /* Click_the_ButtonUITestsLaunchTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		AA25549829022CCF007FB6EE /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = AA25547F29022CCD007FB6EE /* Click the Button */;
+			targetProxy = AA25549729022CCF007FB6EE /* PBXContainerItemProxy */;
+		};
+		AA2554A229022CCF007FB6EE /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = AA25547F29022CCD007FB6EE /* Click the Button */;
+			targetProxy = AA2554A129022CCF007FB6EE /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		AA25548929022CCD007FB6EE /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				AA25548A29022CCD007FB6EE /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+		AA25548E29022CCE007FB6EE /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				AA25548F29022CCE007FB6EE /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		AA2554A829022CCF007FB6EE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		AA2554A929022CCF007FB6EE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		AA2554AB29022CCF007FB6EE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = A2472C81594437576DA78DA1 /* Pods-Click the Button.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Click the Button/Info.plist";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = "-ObjC";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.thiagomonteiro.Click-the-Button";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		AA2554AC29022CCF007FB6EE /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 26542A28D3F0A6FA57F2BFC5 /* Pods-Click the Button.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Click the Button/Info.plist";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = "-ObjC";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.thiagomonteiro.Click-the-Button";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		AA2554AE29022CCF007FB6EE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.thiagomonteiro.Click-the-ButtonTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Click the Button.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Click the Button";
+			};
+			name = Debug;
+		};
+		AA2554AF29022CCF007FB6EE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.thiagomonteiro.Click-the-ButtonTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Click the Button.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Click the Button";
+			};
+			name = Release;
+		};
+		AA2554B129022CCF007FB6EE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.thiagomonteiro.Click-the-ButtonUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "Click the Button";
+			};
+			name = Debug;
+		};
+		AA2554B229022CCF007FB6EE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.thiagomonteiro.Click-the-ButtonUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "Click the Button";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		AA25547B29022CCD007FB6EE /* Build configuration list for PBXProject "Click the Button" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AA2554A829022CCF007FB6EE /* Debug */,
+				AA2554A929022CCF007FB6EE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AA2554AA29022CCF007FB6EE /* Build configuration list for PBXNativeTarget "Click the Button" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AA2554AB29022CCF007FB6EE /* Debug */,
+				AA2554AC29022CCF007FB6EE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AA2554AD29022CCF007FB6EE /* Build configuration list for PBXNativeTarget "Click the ButtonTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AA2554AE29022CCF007FB6EE /* Debug */,
+				AA2554AF29022CCF007FB6EE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AA2554B029022CCF007FB6EE /* Build configuration list for PBXNativeTarget "Click the ButtonUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AA2554B129022CCF007FB6EE /* Debug */,
+				AA2554B229022CCF007FB6EE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		AA66BDDA290ED71300125F85 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 9.0.0;
+			};
+		};
+		AA66BDDF290EDB5A00125F85 /* XCRemoteSwiftPackageReference "swift-package-manager-google-mobile-ads" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/googleads/swift-package-manager-google-mobile-ads.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 9.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		AA66BDDB290ED71400125F85 /* FirebaseDatabase */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = AA66BDDA290ED71300125F85 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseDatabase;
+		};
+		AA66BDDD290ED71400125F85 /* FirebaseDatabaseSwift */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = AA66BDDA290ED71300125F85 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseDatabaseSwift;
+		};
+		AA66BDE0290EDB5A00125F85 /* GoogleMobileAds */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = AA66BDDF290EDB5A00125F85 /* XCRemoteSwiftPackageReference "swift-package-manager-google-mobile-ads" */;
+			productName = GoogleMobileAds;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = AA25547829022CCD007FB6EE /* Project object */;
+}

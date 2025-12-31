@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CLIENT_ID</key>
+	<string>1082539701137-qsdign0oo6fhgp9m7aa6gg69kvuem4kh.apps.googleusercontent.com</string>
+	<key>REVERSED_CLIENT_ID</key>
+	<string>com.googleusercontent.apps.1082539701137-qsdign0oo6fhgp9m7aa6gg69kvuem4kh</string>
+	<key>API_KEY</key>
+	<string>AIzaSyBurdYkSnq4wlVPjaCo5F350TjHXJvcsG4</string>
+	<key>GCM_SENDER_ID</key>
+	<string>1082539701137</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>com.thiagomonteiro.Click-the-Button</string>
+	<key>PROJECT_ID</key>
+	<string>clickthebuttonhighscore</string>
+	<key>STORAGE_BUCKET</key>
+	<string>clickthebuttonhighscore.appspot.com</string>
+	<key>IS_ADS_ENABLED</key>
+	<false></false>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false></false>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true></true>
+	<key>IS_GCM_ENABLED</key>
+	<true></true>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true></true>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:1082539701137:ios:451fbea476fc9ab248a030</string>
+	<key>DATABASE_URL</key>
+	<string>https://clickthebuttonhighscore.firebaseio.com</string>
+</dict>
+</plist>
